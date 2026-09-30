@@ -1,0 +1,8 @@
+.env
+.kuibysheff/
+runs/*
+!runs/2022-09.md
+!runs/.gitkeep
+*.log
+__pycache__/
+*.pyc

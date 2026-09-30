@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="77894bd5-ba9d-4a63-835d-1bc1945c3fff">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.ВедомостьПоТоварамОрганизаций" category="Object">
+				<xr:TypeId>8424afb0-9e11-4215-b0af-ca2682bc9a1a</xr:TypeId>
+				<xr:ValueId>5ca26858-4b34-4e67-92fe-50fb1241a344</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.ВедомостьПоТоварамОрганизаций" category="Manager">
+				<xr:TypeId>0d85c3e8-84e8-4615-a2b7-8b96e4282353</xr:TypeId>
+				<xr:ValueId>69cf5156-55dd-4856-985b-bee6fcf0eaff</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ВедомостьПоТоварамОрганизаций</Name>
+			<Comment/>
+			<ExtendedConfigurationObject>1bf3f8ea-6e4c-49e2-a0cb-ea43db62e1a1</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+		</ChildObjects>
+	</Report>
+</MetaDataObject>

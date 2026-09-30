@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "code-index": {
+      "type": "stdio",
+      "command": "c:/mcp/code-index/bsl-indexer.exe",
+      "args": ["serve", "--path", "${workspaceFolder}"]
+    },
+    "month-close": {
+      "url": "http://localhost/UT_Zakr/hs/mcp/"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Реестр специалистов A2A. Харнес поднимает серверы, диспетчер сам выбирает id.
+peers:
+  - id: peresort
+    agent: peresort
+    port: 8791
+    hint: "пересортица"
+  - id: doc-fix
+    agent: doc-fix
+    port: 8792
+    hint: "ПроверкаКурсовЗачетаВАвансовыхОтчетах, исправление документов"
+  - id: negative-stock
+    agent: negative-stock
+    port: 8793
+    hint: "ИсправлениеОтрицательныхОстатковТоваровОрганизаций"

@@ -1,0 +1,4 @@
+status: found
+summary: Фикстура содержит симптом пересортицы. Поиск по регистрам не выполнялся.
+documents: []
+proposedActions: []

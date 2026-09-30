@@ -1,0 +1,40 @@
+# Dispatcher. Import with kbshff config import. Do not put API keys here.
+# Month-close HTTP is intentionally absent: the harness calls it.
+
+provider:
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-4o"
+  api_key_env: "OPENAI_API_KEY"
+  timeout_ms: 180000
+  max_retries: 3
+  retry_base_delay_ms: 500
+
+mcp:
+  - name: "a2a-peers"
+    command: "python"
+    args: ["tools/a2a-peers/server.py"]
+    timeout_ms: 300000
+
+limits:
+  max_iterations: 40
+  max_tokens: 400000
+  max_duration_sec: 1800
+
+logging:
+  enable_ai_log: true
+  enable_mcp_log: true
+  enable_chat_history: false
+  sink:
+    type: file
+    path: "./logs/month-closer"
+
+access:
+  tools:
+    builtins:
+      - home.list
+      - home.read
+      - home.write
+  filesystem:
+    home:
+      read: ["."]
+      write: ["out/"]
