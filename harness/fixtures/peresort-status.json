@@ -1,0 +1,18 @@
+{
+  "period": "2022-09",
+  "mode": "final",
+  "monthClosedSuccessfully": false,
+  "stagesToRecalc": 1,
+  "stagesCalculated": 8,
+  "periodLocked": false,
+  "stages": [
+    {
+      "code": "ПересортицаТоваров",
+      "name": "Пересортица",
+      "status": "НеВыполнено",
+      "manual": true,
+      "requiresRecalc": true,
+      "comment": "симптом пересортицы на складе"
+    }
+  ]
+}

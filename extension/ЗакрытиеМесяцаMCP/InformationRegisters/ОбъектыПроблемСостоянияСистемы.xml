@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<InformationRegister uuid="ead36a25-aa80-4d6a-932c-f94c7d3f2204">
+		<InternalInfo>
+			<xr:GeneratedType name="InformationRegisterRecord.ОбъектыПроблемСостоянияСистемы" category="Record">
+				<xr:TypeId>77e1284a-f5a0-4e24-88bc-7ffde9b3e922</xr:TypeId>
+				<xr:ValueId>d78082e3-f8ce-426e-b7f4-575156589321</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterManager.ОбъектыПроблемСостоянияСистемы" category="Manager">
+				<xr:TypeId>35aa560b-6c53-46c2-bf8a-8c23417254da</xr:TypeId>
+				<xr:ValueId>a3b25a4c-6c68-45c2-a306-99369ec90a62</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterSelection.ОбъектыПроблемСостоянияСистемы" category="Selection">
+				<xr:TypeId>1def5630-42db-44ac-8c86-cb9e3bfce56c</xr:TypeId>
+				<xr:ValueId>51fdbd54-3f28-4044-a6df-fe823b7ffaf5</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterList.ОбъектыПроблемСостоянияСистемы" category="List">
+				<xr:TypeId>c8f411d1-5e5b-4c3b-8a11-d1ca04574ed1</xr:TypeId>
+				<xr:ValueId>58f9c8b8-90d7-4fb4-80d9-f874514462ca</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordSet.ОбъектыПроблемСостоянияСистемы" category="RecordSet">
+				<xr:TypeId>ea3370be-bc37-43ea-99ae-cc546c4bca1a</xr:TypeId>
+				<xr:ValueId>981667de-f83d-4446-9cdd-2f49ceaff388</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordKey.ОбъектыПроблемСостоянияСистемы" category="RecordKey">
+				<xr:TypeId>8392bdc2-b986-4090-a20e-1f5cb3fa353a</xr:TypeId>
+				<xr:ValueId>8fd9b0be-3667-4822-9204-1f4198b47406</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="InformationRegisterRecordManager.ОбъектыПроблемСостоянияСистемы" category="RecordManager">
+				<xr:TypeId>22c15d71-4a12-49f7-a738-89386eb1047b</xr:TypeId>
+				<xr:ValueId>e5bd56c9-5e94-4e36-b8df-3b66c7dc9ae5</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<ObjectBelonging>Adopted</ObjectBelonging>
+			<Name>ОбъектыПроблемСостоянияСистемы</Name>
+			<Comment />
+			<ExtendedConfigurationObject>06976f0a-2fd3-451f-8ed0-5d8f23b3cf4e</ExtendedConfigurationObject>
+		</Properties>
+		<ChildObjects>
+			<Form>ФормаЗаписи</Form>
+		</ChildObjects>
+	</InformationRegister>
+</MetaDataObject>

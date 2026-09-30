@@ -1,0 +1,42 @@
+# Answer42 is listed for import when ANSWER42_BIN is set and the run passed --allow-ui.
+# Leave the block out of the imported config otherwise: an unusable stdio server fails the check.
+
+provider:
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-4o"
+  api_key_env: "OPENAI_API_KEY"
+  timeout_ms: 180000
+  max_retries: 3
+  retry_base_delay_ms: 500
+
+mcp:
+  - name: "answer42"
+    command: "REQUIRED_ANSWER42_BIN"
+    args: []
+    env:
+      ONEC_PLATFORM_DIR: "REQUIRED_ONEC_PLATFORM_DIR"
+    timeout_ms: 180000
+
+limits:
+  max_iterations: 40
+  max_tokens: 400000
+  max_duration_sec: 1800
+
+logging:
+  enable_ai_log: true
+  enable_mcp_log: true
+  enable_chat_history: false
+  sink:
+    type: file
+    path: "./logs/negative-stock"
+
+access:
+  tools:
+    builtins:
+      - home.list
+      - home.read
+      - home.write
+  filesystem:
+    home:
+      read: ["."]
+      write: ["out/"]
