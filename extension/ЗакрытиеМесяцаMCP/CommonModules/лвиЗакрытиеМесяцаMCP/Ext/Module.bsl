@@ -119,7 +119,7 @@
 		"protocolVersion,capabilities,serverInfo",
 		"2025-03-26",
 		Новый Структура("tools", Новый Структура("listChanged", Ложь)),
-		Новый Структура("name,version", "month-close-mcp", "1.0.5"));
+		Новый Структура("name,version", "month-close-mcp", "1.0.10"));
 	
 КонецФункции
 

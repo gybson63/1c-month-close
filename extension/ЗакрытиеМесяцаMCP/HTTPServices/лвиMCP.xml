@@ -25,7 +25,7 @@
 						</v8:item>
 					</Synonym>
 					<Comment/>
-					<Template>/</Template>
+					<Template>/*</Template>
 				</Properties>
 				<ChildObjects>
 					<Method uuid="9ce95f5b-9dff-4e40-86c2-f49937e04939">
