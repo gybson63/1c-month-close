@@ -233,7 +233,7 @@ function Set-McpStdio(
     [string]$AgentId,
     [string]$Name,
     [string]$Command,
-    [string[]]$Args,
+    [string[]]$CommandArgs,
     [string[]]$EnvPairs,
     [int]$TimeoutMs
 ) {
@@ -250,10 +250,9 @@ function Set-McpStdio(
         "mcp", "add",
         "--name", $Name,
         "--command", $Command,
-        "--cwd", $RepoRoot,
         "--timeout-ms", "$TimeoutMs"
     )
-    foreach ($arg in $Args) {
+    foreach ($arg in $CommandArgs) {
         $argv += @("--arg", $arg)
     }
     foreach ($pair in $EnvPairs) {
