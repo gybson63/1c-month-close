@@ -54,7 +54,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.лвиИспользованиеMCPЗакрытияМесяца</xr:Item>
 			</DefaultRoles>
 			<Vendor>ЛВИ</Vendor>
-			<Version>1.0.8</Version>
+			<Version>1.0.10</Version>
 			<BriefInformation>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
