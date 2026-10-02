@@ -18,11 +18,11 @@ harness/run.os
 
 Харнес пишет `runs/<period>/dispatcher/in/peers.json` и копию `runs/current-peers.json`. Поля элемента: `id`, `agent`, `url`, `port`, `hint`. `hint` — подсказка диспетчеру, не команда харнеса выбрать специалиста.
 
-Домашний каталог движка `kbshff` может лежать только под `.kuibysheff/`. Харнес передаёт `--home homes/<period>/dispatcher` и `--home homes/<period>/<agent>`, затем копирует вход в этот каталог и забирает `out/outcome.json` обратно в `runs/<period>/dispatcher/out/`.
+Домашний каталог движка `kbshff` может лежать только под `.kuibysheff/`. Харнес передаёт `--home homes/<period>/dispatcher` и `--home homes/<period>/<agent>`, копирует вход диспетчера в `homes/.../dispatcher/in`, а специалистам кладёт в `in/` как минимум `playbook.md` и `run.json`, затем забирает `out/outcome.json` обратно в `runs/<period>/dispatcher/out/`.
 
 ## Текст задачи и ответ специалиста
 
-Диспетчер собирает текст сам: период, код этапа, выдержка статуса, что сделать. Ответ специалиста — текст:
+Диспетчер собирает текст сам: период, код этапа, выдержка статуса, что сделать. При `allowUi=true` в `run.json` в текст задачи для `negative-stock` обязательно входит `allow-ui: true` — иначе специалист не трогает Answer42. Ответ специалиста — текст:
 
 ```text
 status: found|not_found|fixed|blocked|needs_ui

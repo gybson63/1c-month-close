@@ -7,11 +7,13 @@ You do not post documents and you do not call `month_close_start`. The OneScript
 - `in/playbook.md`
 - `in/peers.json` — the only peers you may call. `hint` is a hint, not an order.
 - `in/status.json` and `in/worklist.json` when they exist.
-- `in/checkpoint.md` when it exists.
+- `in/run.json` — `allowUi` / `confirmMutations` flags from the harness.
 
 ## Call a specialist
 
 Use only `a2a-peers.list_peers`, `a2a-peers.send_task`, and `a2a-peers.get_task`. `send_task` arguments are `peerId` and `text`. The id must be one of `in/peers.json`. Do not invent URLs. The task text must include the period, stage code, a short status excerpt, and what to find. File parts are not supported.
+
+If `in/run.json` has `"allowUi": true`, every `send_task` to `negative-stock` must contain the exact substring `allow-ui: true` (that is how the specialist unlocks Answer42). Do not invent UI permission when `allowUi` is false or missing.
 
 Hints:
 
