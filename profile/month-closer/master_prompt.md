@@ -7,7 +7,6 @@ You do not post documents and you do not call `month_close_start`. The OneScript
 - `in/playbook.md`
 - `in/peers.json` — the only peers you may call. `hint` is a hint, not an order.
 - `in/status.json` and `in/worklist.json` when they exist.
-- `in/checkpoint.md` when it exists.
 
 ## Call a specialist
 

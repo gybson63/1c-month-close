@@ -2,7 +2,7 @@
 
 Закрытие месяца в базе «УТ Закрытие». OneScript держит HTTP MCP расчёта. Диспетчер `kbshff` при необходимости сам вызывает специалистов по A2A.
 
-Сентябрь 2022 ещё не закрыт. Октябрь не запускать. Точка продолжения: [state/checkpoint.md](state/checkpoint.md).
+Период задаётся `--period`. Следующий месяц харнес пускает только если предыдущий в базе закрыт: `monthClosedSuccessfully=true` и `stagesToRecalc=0`.
 
 ## Состав
 
@@ -12,7 +12,7 @@ profile/              диспетчер month-closer и специалисты 
 profile/registry.yaml подсказки и порты, не автовыбор
 tools/a2a-peers/      stdio MCP: list_peers, send_task, get_task
 harness/run.os        цикл и сухой прогон
-state/checkpoint.md   какой месяц открыт
+state/checkpoint.md   заметка о прогонах, на запуск не влияет
 runs/2022-09.md       журнал уже сделанного прогона
 extension/            исходники расширения ЗакрытиеМесяцаMCP без _deploy
 ```

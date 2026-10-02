@@ -9,13 +9,10 @@ alwaysApply: true
 
 - `docs/playbook.md` — цикл, ручные этапы, запреты
 - `docs/connections.md` — харнес, диспетчер, специалисты A2A
-- `state/checkpoint.md` — какой месяц открыт
 - `README.md` — как запускать
 
-Сентябрь 2022 закрыт: `monthClosedSuccessfully=true`, `stagesToRecalc=0`, период не заблокирован. Октябрь не запускался. Журнал: `runs/2022-09.md`. Актуальная точка — `state/checkpoint.md`.
+Какой месяц можно запускать, решает база: `month_close_status` предыдущего периода с `monthClosedSuccessfully=true` и `stagesToRecalc=0`. Файл `state/checkpoint.md` на запуск не влияет. Журнал сентября: `runs/2022-09.md`.
 
 Роли не смешивать. `harness/run.os` вызывает `month_close_*` и держит флаги `--confirm-mutations` / `--confirm-lock`. Диспетчер `month-closer` сам решает, кого звать, и ходит через `tools/a2a-peers`. Специалисты: `peresort`, `doc-fix`, `negative-stock` (`kbshff a2a`). Answer42 только у `negative-stock` и только с `--allow-ui`.
 
 Секреты только в `.env` (его пишет `scripts/configure-live.ps1` из пользователя базы, пароля и ключа polza.ai). Не коммитить `.env` и `.kuibysheff/`. Публикацию IIS не менять.
-
-Когда месяц или следующий шаг меняется, обновить `state/checkpoint.md` в том же изменении.
