@@ -15,6 +15,9 @@ mcp:
     args: []
     env:
       ONEC_PLATFORM_DIR: "REQUIRED_ONEC_PLATFORM_DIR"
+      # kbshff strips the process home; Answer42 needs Path.home() at import.
+      USERPROFILE: "REQUIRED_USERPROFILE"
+      HOME: "REQUIRED_USERPROFILE"
     timeout_ms: 180000
 
 limits:

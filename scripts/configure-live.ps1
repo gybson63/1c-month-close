@@ -462,9 +462,13 @@ foreach ($agent in $Agents) {
         Set-McpStdio $Kbshff $agent "a2a-peers" $python @($serverPy) @() 300000
     }
     if ($agent -eq "negative-stock" -and $configureUi) {
+        $userHome = [Environment]::GetFolderPath("UserProfile")
+        if (-not $userHome) { $userHome = $env:USERPROFILE }
         Set-McpStdio $Kbshff $agent "answer42" $answer42 @() @(
             "ONEC_PLATFORM_DIR=$platform",
-            "ONEC_MCP_CREDENTIALS_FILE=$credentials"
+            "ONEC_MCP_CREDENTIALS_FILE=$credentials",
+            "USERPROFILE=$userHome",
+            "HOME=$userHome"
         ) 180000
     }
     Invoke-Kbshff $Kbshff @(

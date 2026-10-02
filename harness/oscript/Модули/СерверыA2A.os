@@ -104,7 +104,7 @@
 	Аргументы.Добавить("--home");
 	Аргументы.Добавить("homes/" + Период + "/dispatcher");
 	Аргументы.Добавить("--prompt");
-	Аргументы.Добавить("Прочитай in/playbook.md, in/peers.json, in/status.json, in/worklist.json и in/run.json. Сам реши, какого специалиста звать через a2a-peers. Запиши out/outcome.json. Расчёт месяца не запускай.");
+	Аргументы.Добавить("Прочитай in/playbook.md, in/peers.json, in/status.json, in/worklist.json и in/run.json. Сам реши, какого специалиста звать через a2a-peers. Если in/run.json содержит allowUi=true, в текст send_task для negative-stock обязательно включи точную строку allow-ui: true. Запиши out/outcome.json. Расчёт месяца не запускай.");
 	Возврат Окружение.ЗапуститьИЖдать(Бинарник, Аргументы, Корень, "диспетчер month-closer", ПериодОпросаСек);
 КонецФункции
 
